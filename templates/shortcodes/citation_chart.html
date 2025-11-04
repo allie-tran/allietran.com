@@ -1,0 +1,92 @@
+{% set data = load_data(path="static/scholar.json") %}
+
+{# Optional metrics; safe if missing #}
+{% set metrics = load_data(path="static/scholar_metrics.json") %}
+
+{% set _id = id | default(value="scholar-citations") %}
+{% set _width = width | default(value=900) %}
+{% set _height = height | default(value=320) %}
+{% set _show_metrics = show_metrics | default(value=true) %}
+
+
+<div id="{{ _id }}-block" style="width:{{ _width }}px;margin:1rem 0;">
+  {% if _show_metrics %}
+  <div class="scholar-metrics" style="
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:.75rem;
+      margin-bottom:.75rem;
+      ">
+    <div class="metric" style="padding:.75rem;border:1px solid rgba(0,0,0,.08);border-radius:.5rem;">
+      <div style="font-size:.75rem;opacity:.7;">Citations</div>
+      <div id="{{ _id }}-citations" style="font-size:1.4rem;font-weight:600;">—</div>
+    </div>
+    <div class="metric" style="padding:.75rem;border:1px solid rgba(0,0,0,.08);border-radius:.5rem;">
+      <div style="font-size:.75rem;opacity:.7;">h-index</div>
+      <div id="{{ _id }}-hindex" style="font-size:1.4rem;font-weight:600;">
+        {{ metrics.h_index | default(value="—") }}
+      </div>
+    </div>
+    <div class="metric" style="padding:.75rem;border:1px solid rgba(0,0,0,.08);border-radius:.5rem;">
+      <div style="font-size:.75rem;opacity:.7;">i10-index</div>
+      <div id="{{ _id }}-i10" style="font-size:1.4rem;font-weight:600;">
+        {{ metrics.i10_index | default(value="—") }}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  <div id="{{ _id }}-wrap"
+       style="position:relative;width:100%;height:{{ _height }}px;">
+    <canvas id="{{ _id }}"></canvas>
+  </div>
+
+  {% if metrics.last_updated %}
+  <div style="margin-top:.25rem;font-size:.75rem;opacity:.6;">
+    Last updated: {{ metrics.last_updated }}
+  </div>
+  {% endif %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+(function () {
+  // Yearly rows for the chart
+  const rows = {{ data | json_encode() | safe }};
+  const labels = rows.map(d => d.year);
+  const values = rows.map(d => d.citations);
+
+  // Metrics (may be missing)
+  const provided = {{ metrics | json_encode() | safe }};
+  const totalFromYears = values.reduce((a, b) => a + (Number(b) || 0), 0);
+  const total = Number(provided.citations_total) || totalFromYears;
+
+  // Fill metric numbers
+  const citEl = document.getElementById('{{ _id }}-citations');
+  if (citEl) citEl.textContent = total.toLocaleString();
+
+  // Render chart
+  const el = document.getElementById('{{ _id }}');
+  if (!el) return;
+  new Chart(el.getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        label: 'Citations per year',
+        data: values,
+        borderWidth: 1
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false, // use wrapper's fixed height
+      scales: {
+        x: { title: { display: true, text: 'Year' } },
+        y: { beginAtZero: true, title: { display: true, text: 'Citations' } }
+      },
+      plugins: { legend: { display: false } }
+    }
+  });
+})();
+</script>

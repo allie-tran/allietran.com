@@ -10,9 +10,8 @@ template="plain.html"
 
 | | |
 |----|----|
-| 08.2024 - present | Postdoctoral Researcher, Dublin City University, Ireland |
-| 04.2024 - 07.2025 | Postdoctoral Researcher, Dublin City University, Ireland |
-| 10.2024 - 04.2025 | Postdoctoral Researcher, Dublin City University, Ireland |
+| 10.2024 - present | Postdoctoral Researcher, Dublin City University, Ireland |
+| 01.2024 - present | Part-time Lecture, School of Computing, Dublin City University, Ireland |
 | 10.2023 - 03.2024 | Research Assistant, Dublin City University, Ireland |
 
 ### Education
@@ -27,9 +26,9 @@ template="plain.html"
 | | | |
 |---|---|---|
 | 2025 | Conference | Conference Chair, Interactive Arts Track co-Chair, [ACM MM 2025](https://acmmm2025.org/), The 33rd ACM International Conference on Multimedia, Dublin, Ireland. |
-| 2025 | Conference | Local Organising co-Chair, [MediaEval 2025](https://multimediaeval.github.io/), Multimedia Evaluation Benchmark, Dublin, Ireland. |
+| 2025 | Conference | TPC co-Chair, [AICS 2025](https://aicsconf.org/), 33rd International Conference on Artificial Intelligence and Cognitive Science, Dublin, Ireland. |
+| 2025 | Workshop | Local Organising co-Chair, [MediaEval 2025](https://multimediaeval.github.io/), Multimedia Evaluation Benchmark, Dublin, Ireland. |
 | 2025 | Conference | Local Organising co-Chair, [CBMI 2025](http://www.cbmi2025.org/), The 22nd International Conference on Content-based Multimedia Indexing, Dublin, Ireland. |
-| 2025 | Conference | TPC co-Chair | [AICS 2025](https://aicsconf.org/), 33rd International Conference on Artificial Intelligence and Cognitive Science, Dublin, Ireland. |
 | 2023 | Conference | Local co-Chair, [ECIR 2023](http://www.ecir2023.org/), The 45th European Conference on Information Retrieval, Dublin, Ireland. |
 | 2026 | Workshop | Co-Organiser, NTCIR-19 CAMEO: Composed Access to Multimodal E-commerce Objects. |
 | 2026 | Workshop | Co-Organiser, [NTCIR-19 Lifelog](http://ntcir-lifelog.computing.dcu.ie/) collaborative benchmarking exercises. |
