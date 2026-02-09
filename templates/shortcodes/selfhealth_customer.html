@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SelfHealth: Strategic Stakeholder Discovery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+       
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            border: 1px solid #E2E8F0;
+        }
+        .disclaimer {
+            font-size: 0.7rem;
+            color: #94A3B8;
+            font-style: italic;
+            text-align: center;
+            margin-top: 0.5rem;
+        }
+    </style>
+    <!-- 
+        PALETTE: "Vibrant Clinical"
+        Primary: #0D9488 (Teal)
+        Secondary: #F97316 (Orange)
+        Accent: #3B82F6 (Blue)
+        NO SVG or MERMAID JS USED.
+    -->
+</head>
+<body class="pb-12">
+    <main class="container mx-auto px-2 mt-10">
+        
+        <!-- Pillar Section -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="card p-8 border-b-4 border-teal-600">
+                <h6 class="font-bold text-teal-800 uppercase tracking-wider mb-2">The Mission</h3>
+                <p class="text-sm text-gray-600">Reducing hospital readmissions in Irish healthcare by supporting independent living through AI-driven behavioral summaries.</p>
+            </div>
+            <div class="card p-8 border-b-4 border-orange-500">
+                <h6 class="font-bold text-orange-800 uppercase tracking-wider mb-2">The Technology</h3>
+                <p class="text-sm text-gray-600">Wearable cameras capturing "life data" translated into summaries for clinical and family intervention.</p>
+            </div>
+            <div class="card p-8 border-b-4 border-blue-600">
+                <h6 class="font-bold text-blue-800 uppercase tracking-wider mb-2">The Impact</h3>
+                <p class="text-sm text-gray-600">Relieving pressure on the HSE and providing Family Carers Ireland members with critical peace of mind.</p>
+            </div>
+        </div>
+
+        <!-- Section 1: Users -->
+        <section class="mb-16">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="h-12 w-2 bg-teal-600 rounded-full"></div>
+                <h3 class="text-3xl font-bold">1. User Segmentation</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <div class="card p-4 border-l-8 border-teal-500">
+                        <h5 class="font-bold text-xl mb-1">Primary: The Resident/Patient</h5>
+                        <p class="text-sm text-gray-500 mb-3">Early-stage dementia patients in home care or step-down units.</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-teal-50 text-teal-700 text-xs px-2 py-1 rounded">Autonomy Focus</span>
+                            <span class="bg-teal-50 text-teal-700 text-xs px-2 py-1 rounded">Dignity First</span>
+                        </div>
+                    </div>
+                    <div class="card p-4 border-l-8 border-orange-500">
+                        <h5 class="font-bold text-xl mb-1">Secondary: The Care Circle</h5>
+                        <p class="text-sm text-gray-500 mb-3">Family members, private carers from <strong>Home Instead Ireland</strong> or <strong>Comfort Keepers</strong>.</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-orange-50 text-orange-700 text-xs px-2 py-1 rounded">Reduced Burnout</span>
+                            <span class="bg-orange-50 text-orange-700 text-xs px-2 py-1 rounded">Summary Driven</span>
+                        </div>
+                    </div>
+                    <div class="card p-4 border-l-8 border-blue-500">
+                        <h5 class="font-bold text-xl mb-1">Clinical: Specialized Staff</h5>
+                        <p class="text-sm text-gray-500 mb-3">Psychologists at <strong>Mercer’s Institute (St. James’s)</strong> or HSE Community Health Teams.</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2 py-1 rounded">Data Validation</span>
+                            <span class="bg-blue-50 text-blue-700 text-xs px-2 py-1 rounded">Early Detection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-8">
+                    <h4 class="text-center font-bold text-gray-700 mb-4">User Priorities: Privacy vs. Safety</h4>
+                    <div class="chart-container">
+                        <canvas id="userNeedsRadar"></canvas>
+                    </div>
+                    <p class="disclaimer">Note: Graph values are for demonstrative purposes only.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Customers -->
+        <section class="mb-16 bg-white rounded-2xl p-4 shadow-inner border border-gray-100">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="h-12 w-2 bg-orange-500 rounded-full"></div>
+                <h3 class="text-3xl font-bold">2. Economic Buyers (Customers)</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+               <div class="card p-4 order-2 lg:order-1 lg:sticky lg:top-8 lg:self-start">
+    <h5 class="text-center font-bold text-gray-700 mb-4">Market Potential by Sector</h5>
+    <div class="chart-container">
+        <canvas id="marketPotentialChart"></canvas>
+    </div>
+    <p class="disclaimer">Note: Market projections are for demonstrative purposes only.</p>
+</div>
+
+                <div class="order-1 lg:order-2 space-y-6">
+                    <div>
+                        <h5 class="text-xl font-bold text-teal-600 mb-2 underline">Direct to Consumer (B2C)</h5>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-500 mt-1">&#10004;</span>
+                                <div><strong>Private Families:</strong> High-income families or "Sandwich Generation" adults caring for parents and children simultaneously.</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-teal-500 mt-1">&#10004;</span>
+                                <div><strong>Value Proposition:</strong> "Peace of Mind" market - 24/7 awareness without constant physical presence.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-xl font-bold text-orange-600 mb-2 underline">Public Sector (B2G)</h5>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-orange-500 mt-1">&#10004;</span>
+                                <div><strong>HSE Integrated Care:</strong> Funding via national digital health budgets to keep elderly residents in "Home-First" programs.</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-orange-500 mt-1">&#10004;</span>
+                                <div><strong>Local CHOs:</strong> Community Healthcare Organizations seeking to reduce geriatric bed-blocking.</div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-xl font-bold text-blue-600 mb-2 underline">Private Healthcare (B2B)</h5>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">&#10004;</span>
+                                <div><strong>Private Insurers:</strong> <strong>Vhi Health</strong>, <strong>Laya Healthcare</strong>, or <strong>Irish Life</strong> exploring preventive tech to lower long-term claim costs.</div>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-blue-500 mt-1">&#10004;</span>
+                                <div><strong>Nursing Groups:</strong> Groups like <strong>Bartra Healthcare</strong> or <strong>TLC Group</strong> enhancing their "Premium Care" tech-stack.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Partners -->
+        <section class="mb-16">
+            <div class="flex items-center gap-4 mb-8">
+                <div class="h-12 w-2 bg-blue-600 rounded-full"></div>
+                <h3 class="text-3xl font-bold">3. Strategic Partners & Competitors</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Partnerships -->
+                <div class="card p-4 bg-blue-50/50">
+                    <h4 class="font-bold text-blue-900 mb-4 flex items-center gap-2">
+                        <span class="text-2xl">&#129309;</span> Critical Enablers
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <p class="font-bold text-sm text-blue-800">The Alzheimer Society of Ireland</p>
+                            <p class="text-xs text-gray-600">Access to clinical advisory groups and patient feedback loops.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <p class="font-bold text-sm text-blue-800">Family Carers Ireland</p>
+                            <p class="text-xs text-gray-600">Primary distribution partner for user-discovery workshops.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <p class="font-bold text-sm text-blue-800">Adapt Centre (DCU)</p>
+                            <p class="text-xs text-gray-600">Technological R&D for egocentric computer vision models.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competitor Comparison (HTML/CSS Based) -->
+                <div class="card p-4 bg-orange-50/50">
+                    <h4 class="font-bold text-orange-900 mb-4 flex items-center gap-2">
+                        <span class="text-2xl">&#127942;</span> Competitive Landscape
+                    </h4>
+                    <div class="space-y-3">
+                        <div class="grid grid-cols-3 gap-2 text-xs font-bold text-gray-500 px-2 uppercase">
+                            <div>Brand</div>
+                            <div>Tech Type</div>
+                            <div>SelfHealth Diff</div>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg border border-orange-100">
+                            <div class="text-sm font-bold">Tunstall</div>
+                            <div class="text-xs text-gray-500">Pendant/Sensors</div>
+                            <div class="text-xs text-orange-600 font-bold">Passive Summaries</div>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg border border-orange-100">
+                            <div class="text-sm font-bold">HaloCare</div>
+                            <div class="text-xs text-gray-500">In-Home Hubs</div>
+                            <div class="text-xs text-orange-600 font-bold">First-Person Perspective</div>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg border border-orange-100">
+                            <div class="text-sm font-bold">Home Instead</div>
+                            <div class="text-xs text-gray-500">Human Care</div>
+                            <div class="text-xs text-orange-600 font-bold">24/7 Scalability</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Roadmap -->
+        <section class="bg-[#1E293B] rounded-3xl p-10 text-white text-center">
+            <h2 class="text-3xl font-black mb-6">SelfHealth Validation Roadmap</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div class="text-[#0D9488] font-bold mb-1">Q1: Discover</div>
+                    <p class="text-xs text-gray-400">Interviews with Family Carers Ireland members.</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div class="text-[#3B82F6] font-bold mb-1">Q2: Collaborate</div>
+                    <p class="text-xs text-gray-400">Secure clinical mentor at St. James’s Hospital.</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div class="text-[#F97316] font-bold mb-1">Q3: Prototype</div>
+                    <p class="text-xs text-gray-400">Alpha testing egocentric AI models at DCU.</p>
+                </div>
+                <div class="p-4 bg-white/5 rounded-xl border border-white/10">
+                    <div class="text-white font-bold mb-1">Q4: Pilot</div>
+                    <p class="text-xs text-gray-400">Live deployment with a clinical partner.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 text-center text-gray-400 text-sm">
+        <p>This analysis is part of a Customer Discovery exercise. All specific clinical mentions are proposed for pilot evaluation.</p>
+    </footer>
+
+    <script>
+        // Utility for multi-line labels
+        function wrap(label) {
+            const limit = 16;
+            if (label.length <= limit) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let current = words[0];
+            for (let i = 1; i < words.length; i++) {
+                if ((current + " " + words[i]).length <= limit) {
+                    current += " " + words[i];
+                } else {
+                    lines.push(current);
+                    current = words[i];
+                }
+            }
+            lines.push(current);
+            return lines;
+        }
+
+        const tooltipConfig = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            return Array.isArray(label) ? label.join(' ') : label;
+                        }
+                    }
+                },
+                legend: {
+                    position: 'bottom',
+                    labels: { boxWidth: 12, padding: 20, font: { size: 11 } }
+                }
+            }
+        };
+
+        // --- CHART 1: User Needs Radar ---
+        new Chart(document.getElementById('userNeedsRadar'), {
+            type: 'radar',
+            data: {
+                labels: ['Independence', 'Privacy', 'Safety Assurance', 'Simplicity', 'Clinical Data', 'Family Access'].map(wrap),
+                datasets: [
+                    {
+                        label: 'Patient Needs',
+                        data: [100, 95, 60, 80, 40, 30],
+                        borderColor: '#0D9488',
+                        backgroundColor: 'rgba(13, 148, 136, 0.2)',
+                        pointBackgroundColor: '#0D9488'
+                    },
+                    {
+                        label: 'Carer Needs',
+                        data: [50, 40, 100, 70, 85, 95],
+                        borderColor: '#F97316',
+                        backgroundColor: 'rgba(249, 115, 22, 0.2)',
+                        pointBackgroundColor: '#F97316'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                ...tooltipConfig,
+                scales: {
+                    r: {
+                        suggestedMin: 0,
+                        suggestedMax: 100,
+                        ticks: { display: false }
+                    }
+                }
+            }
+        });
+
+        // --- CHART 2: Market Potential ---
+        new Chart(document.getElementById('marketPotentialChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Direct to Families', 'HSE / Public Sector', 'Private Nursing Homes', 'Health Insurers'].map(wrap),
+                datasets: [
+                    {
+                        label: 'Estimated Adoption Speed',
+                        data: [85, 30, 60, 45],
+                        backgroundColor: '#0D9488'
+                    },
+                    {
+                        label: 'Contract Scale Value',
+                        data: [20, 95, 75, 80],
+                        backgroundColor: '#3B82F6'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                ...tooltipConfig,
+                scales: {
+                    y: { beginAtZero: true, max: 100 }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

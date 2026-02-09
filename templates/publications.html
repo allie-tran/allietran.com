@@ -18,6 +18,17 @@
 		<table>
 		{% for bib in data.bibliographies %}
 		<tr>
+    <td>
+        <span style="color: gray;">
+        ({{ loop.index }})
+        </span>
+    </td>
+    <td>
+    {% if bib.tags.year %}
+    {{ bib.tags.year }}
+    {% endif %}
+    </td>
+
 
 
 		<td>
@@ -36,10 +47,15 @@
 		{% if bib.tags.note %}
 		<br>
 		{% if bib.tags.note is containing("Award") or bib.tags.note is containing("Winner") or bib.tags.note is containing("Honorable Mention") %}
-		<i class="fas fa-award fa-lg"></i>
+        <span style="font-weight: bold; color: #bd93f9;">
+            <i class="fas fa-award fa-lg"></i> {{ latex::format(text=bib.tags.note) }}
+        </span>
+    {% else %}
+        <span style="font-style: italic; color: #6272a4;">
+        {{ latex::format(text=bib.tags.note) }}
+        </span>
 		{% endif %}
 
-    {{ latex::format(text=bib.tags.note) }}
 		{% endif %}
 
 		</td>
