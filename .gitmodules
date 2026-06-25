@@ -1,3 +1,6 @@
 [submodule "themes/zola-resume"]
 	path = themes/zola-resume
 	url = https://github.com/AlongWY/zola-resume.git
+[submodule "cv-latex"]
+	path = cv-latex
+	url = https://git.overleaf.com/6908dadee346be9b0121dad1

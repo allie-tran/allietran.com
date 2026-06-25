@@ -6,52 +6,131 @@ template="plain.html"
 
 # Curriculum Vitae
 
-### Employment History
+---
+
+## Employment
 
 | | |
 |----|----|
-| 10.2024 - present | Postdoctoral Researcher, Dublin City University, Ireland |
-| 01.2024 - present | Part-time Lecture, School of Computing, Dublin City University, Ireland |
-| 10.2023 - 03.2024 | Research Assistant, Dublin City University, Ireland |
+| 10.2024 – present | Postdoctoral Researcher, ADAPT Centre, School of Computing, Dublin City University, Ireland |
+| 01.2024 – present | Part-time Lecturer, School of Computing, Dublin City University, Ireland |
+| 10.2023 – 03.2024 | Research Assistant, ADAPT Centre, Dublin City University, Ireland |
+| 2021 | Data Analyst (Intern), Health Service Executive (HSE), Ireland |
+| 2018 – 2019 | Data Scientist, Deep Kafe Service, Vietnam |
 
-### Education
+---
+
+## Education
 
 | | |
 |----|----|
-| 2019 - 2024 | PhD, School of Computing, Dublin City University, Ireland |
-| 2014 - 2018 | BSc in Mathematics and Computer Science, Ho Chi Minh City University of Science, Vietnam |
+| 2019 – 2024 | PhD in Computing, Dublin City University, Ireland |
+| 2017 | STEP@TUAT — Short-Term Exchange Program in Science and Engineering, Tokyo University of Agriculture and Technology, Japan |
+| 2014 – 2018 | BSc in Mathematics and Computer Science (Honours Programme), VNU-HCM University of Science, Vietnam |
 
-### Organized Conferences / Workshops / Tutorials
+---
 
-| | | |
-|---|---|---|
-| 2025 | Conference | Conference Chair, Interactive Arts Track co-Chair, [ACM MM 2025](https://acmmm2025.org/), The 33rd ACM International Conference on Multimedia, Dublin, Ireland. |
-| 2025 | Conference | TPC co-Chair, [AICS 2025](https://aicsconf.org/), 33rd International Conference on Artificial Intelligence and Cognitive Science, Dublin, Ireland. |
-| 2025 | Workshop | Local Organising co-Chair, [MediaEval 2025](https://multimediaeval.github.io/), Multimedia Evaluation Benchmark, Dublin, Ireland. |
-| 2025 | Conference | Local Organising co-Chair, [CBMI 2025](http://www.cbmi2025.org/), The 22nd International Conference on Content-based Multimedia Indexing, Dublin, Ireland. |
-| 2023 | Conference | Local co-Chair, [ECIR 2023](http://www.ecir2023.org/), The 45th European Conference on Information Retrieval, Dublin, Ireland. |
-| 2026 | Workshop | Co-Organiser, NTCIR-19 CAMEO: Composed Access to Multimodal E-commerce Objects. |
-| 2026 | Workshop | Co-Organiser, [NTCIR-19 Lifelog](http://ntcir-lifelog.computing.dcu.ie/) collaborative benchmarking exercises. |
-| 2025 | Workshop | Co-Organiser, [1st CASTLE Multimodal Analytics Challenge](https://castle-dataset.github.io/) at ACM MM 2025. |
-| 2025 | Workshop | Co-Organiser, [AIQAM'25](https://aiqam.github.io/) (The 2nd AI-Enhanced Quality Assessment of Multimedia) at ACM MM 2025. |
-| 2025 | Workshop | Co-Organiser, [LSC'25 - Lifelog Search Challenge](http://lifelogsearch.org/lsc/) workshop at ACM ICMR 2025. |
-| 2025 | Workshop | Co-Organiser, [NTCIR-18 Lifelog](http://ntcir-lifelog.computing.dcu.ie/) collaborative benchmarking exercises. |
-| 2024 | Workshop | Co-Organiser, [AIQAM Workshop](https://aiqam.github.io/) at ACM ICMR 2024. |
-| 2023 | Workshop | Co-Organiser, [NTCIR-17 Lifelog](http://ntcir-lifelog.computing.dcu.ie/) collaborative benchmarking exercises. |
+## Grants
 
-### Teaching Activities
+| | |
+|----|----|
+| 2026 | **WhoDunnit** — Building a Socially-Grounded QA Benchmark for Multimodal Human Sensing. Award: **€7,400**. Adapt ACORN Funding Call. |
+| 2025 | [**ACM SIGMM Special Initiatives 2025**](https://www.sigmm.org/news/acm-sigmm-call-funding-special-initiatives-2025) — CASTLE 2.0: The 2nd Workshop on Multimodal Lifelog Challenges. Award: **€10,000**. |
+| 2024 | [**SelfHealth Project**](https://www.sfi.ie/funding/funding-calls/sfi-arc-hub-programme/), SFI ARC Hub Programme. Award: **€126,000**. Co-PI. Funded by Science Foundation Ireland. |
 
-| | | | | |
-|----|----|----|----|----|
-| Fall 2025 | DCU | Module Coordinator | Lecture | CSC1009: Digital World |
-| Fall 2025 | University of Bergen | External Examiner | Examining | Undergraduate's Project in MIX204 - Design for Media Use |
-| Spring 2025 | DCU | Module Coordinator | Lecture | CSC1063: Managing Enterprise Computer Systems |
-| Spring 2024 | DCU | Module Coordinator | Lecture | CA114: Managing Enterprise Computer Systems |
-| Fall 2023 | DCU | Joint-coordinator | Lecture | CA4025: Application Domains 3 |
-| Spring 2025 | DCU | Guest Lecturer | Lecture | CA4109: Machine Learning |
-| Fall 2024 | DCU | Guest Lecturer | Lecture | CSC1116/CSC1043: Exploring Innovative & Disruptive Technologies |
-| Spring 2024 | DCU | Guest Lecturer | Lecture | CA4109: Machine Learning |
-| Spring 2024 | Klagenfurt University | Invited Speaker | Online Lecture | Lifelogging: Concept-based Search, Embeddings, and QA |
-| Fall 2023 | University of Bergen | Invited Speaker | Online Lecture | MySceal and MyEachtra. A journey in lifelogging from Concept-based Search to Embedding models for Q&amp;A from Lifelogs |
-| Spring 2023 | DCU | Guest Lecturer | Lecture | CA4016: Application Domains 2 |
-| 2021–2023 | DCU | Tutor/Demonstrator | Practical/Tutorial | CA682: Data Visualisation and Management |
+---
+
+## Awards & Recognition
+
+| | |
+|----|----|
+| 2026 | **Winner**, Lifelog Search Challenge (LSC'26) |
+| 2026 | **Shortlisted**, President's Awards for Excellence in Teaching: New Lecturers, DCU |
+| 2026 | Digital Badge for Universal Design in Teaching and Learning (UDL), AHEAD & UCD |
+| 2025 | **Adapt Early Stage Researcher of the Year** |
+| 2025 | Associate Fellowship of the Higher Education Academy (AFHEA), Advance HE |
+| 2022 | **Winner**, Lifelog Search Challenge (LSC'22) |
+| 2022 | **Best Paper Candidate**, International Conference on Content-Based Multimedia Indexing (CBMI 2022) — *An Exploration into the Benefits of the CLIP model for Lifelog Retrieval* |
+| 2022 | **Best Demonstration Award**, International Conference on Multimedia Modeling (MMM 2022) |
+| 2022 | **Best Oral Presentation**, NTCIR-16 Lifelog-4 |
+| 2022 | Presentation Prize, DCU Research Day |
+| 2021 | **Winner**, Lifelog Search Challenge (LSC'21) |
+| 2020 | **Winner**, Lifelog Search Challenge (LSC'20) |
+
+---
+
+## Teaching
+
+### Module Coordination
+
+| Period | Institution | Module |
+|----|----|----|
+| Spring 2027 | DCU | CSC1009: Digital World |
+| Fall 2025 | DCU | CSC1009: Digital World |
+| Spring 2024, 2025 | DCU | CSC1063: Managing Enterprise Computer Systems |
+| Spring 2023 | DCU | CA4025: Application Domains 3 (Joint Coordinator) |
+
+### Guest Lectures & Other Roles
+
+| Period | Institution | Role & Module |
+|----|----|----|
+| Spring 2026 | DCU | Guest Lecturer — CSC1121: Mechanics of Search |
+| Fall 2025 | DCU | Guest Lecturer — CSC1115: High-Tech Innovation & Entrepreneurship |
+| Fall 2025 | DCU | Guest Lecturer — CSC1116/CSC1043: Exploring Innovative & Disruptive Technologies |
+| Spring 2025 | DCU | Guest Lecturer — CA4109: Machine Learning |
+| Fall 2024 | DCU | Guest Lecturer — CSC1116/CSC1043: Exploring Innovative & Disruptive Technologies |
+| Spring 2024 | DCU | Guest Lecturer — CA4109: Machine Learning |
+| Spring 2023 | DCU | Guest Lecturer — CA4016: Application Domains 2 |
+| 2021 – 2023 | DCU | Tutor/Demonstrator — CA682: Data Visualisation and Management |
+| 2025 | University of Bergen | External Examiner — Undergraduate Project |
+| Spring 2024 | Klagenfurt University | Invited Online Lecture — Lifelogging: Concept-based Search, Embeddings, and QA |
+| Fall 2023 | University of Bergen | Invited Online Lecture — MyScéal and MyEachtra: From Concept-based Search to Embedding Models for Q&A |
+
+---
+
+## Service & Leadership
+
+### Conference Organisation
+
+| Year | Role |
+|----|----|
+| 2028 | TPC co-Chair, MMM 2028 – 34th International Conference on Multimedia Modeling, Davos, Switzerland |
+| 2027 | Workshops co-Chair, ACM Web Conference 2027, Dublin, Ireland |
+| 2027 | Demo co-Chair, [MMM 2027](https://www.mmm2027.net/), Siem Reap, Cambodia |
+| 2025 | Interactive Arts Track co-Chair, [ACM MM 2025](https://acmmm2025.org/), Dublin, Ireland |
+| 2025 | TPC co-Chair, [AICS 2025](https://aicsconf.org/), Dublin, Ireland |
+| 2025 | Local Organising Chair, [MediaEval 2025](https://multimediaeval.github.io/), Dublin, Ireland |
+| 2025 | Local Organising co-Chair, [CBMI 2025](http://www.cbmi2025.org/), Dublin, Ireland |
+| 2023 | Local co-Chair, [ECIR 2023](http://www.ecir2023.org/), Dublin, Ireland |
+
+### Workshops & Challenges
+
+| Year | Role |
+|----|----|
+| 2026 | Lead Organiser, [LSC'26 – Lifelog Search Challenge](http://lifelogsearch.org/lsc/) at ACM ICMR 2026 |
+| 2026 | Lead Organiser, [CAMEO: Composed Access to Multimodal E-commerce Objects](https://cameo-task.com/) |
+| 2025, 2026 | Co-Organiser, [CASTLE: Multimodal Analytics Challenges](https://castle-dataset.github.io/) at ACM Multimedia & CVPR |
+| 2024, 2025 | Co-Organiser, [AIQAM](https://aiqam.github.io/) at ACM ICMR 2024 & ACM MM 2025 |
+| 2025 | Proceedings Chair, [LSC'25 – Lifelog Search Challenge](http://lifelogsearch.org/lsc/) at ACM ICMR 2025 |
+| 2023 – 2026 | Co-Organiser, [NTCIR-17–19 Lifelog Benchmarking Series](http://ntcir-lifelog.computing.dcu.ie/) |
+
+---
+
+## Supervision
+
+| Year | Role |
+|----|----|
+| 2025 – present | Secondary Supervisor — Thang-Long Nguyen-Ho (PhD, hierarchical multimodal organisation of lifelog data) |
+| 2024 – present | Research Mentor — Quang-Linh Tran (PhD, LLMs for lifelog QA) |
+| 2024 – present | Research Mentor — Hoang-Bao Le (PhD, composed image retrieval) |
+| 2024 – 2025 | Research Mentor — Quang Le (PhD, generative AI) |
+
+---
+
+## Invited Talks
+
+| Year | Event |
+|----|----|
+| 2025 | **Keynote Speaker**, [SIGMM European Chapter Symposium](https://sites.google.com/view/sigmm-eu-chapter/events/chapter-kick-off-meeting) at ACM Multimedia 2025, Dublin, Ireland |
+| 2024 | Guest Lecture, Klagenfurt University, Austria — *Lifelogging: Concept-based Search, Embeddings, and QA* |
+| 2023 | Guest Lecture, University of Bergen, Norway — *MyScéal and MyEachtra: A Journey in Lifelogging* |
