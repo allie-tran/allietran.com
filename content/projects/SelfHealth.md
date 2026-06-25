@@ -34,7 +34,5 @@ The following video provides a brief overview of the SelfHealth platform:
 ### Commercialisation
 SelfHealth is expected to be commercialised as part of the Arc Hub initiative from Research Ireland.
 
-<img src="/images/SelfHealth.png" alt="SelfHealth Summary" width="1000"/>
+<img src="/images/SelfHealth.png" alt="Image of SelfHealth Summary" width="1000"/>
 
-
-{{ selfhealth_customer() }}
