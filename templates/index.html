@@ -33,4 +33,35 @@
       </div>
     </div>
 </section>
+
+{% if section.extra.news %}
+<section class='section pt-0'>
+  <div class='container'>
+    <div class="content">
+      <h2>Recent News</h2>
+      <ul style="list-style: none; padding-left: 0;">
+        {% for item in section.extra.news %}
+        <li style="margin-bottom: 0.6em;">
+          <span class="tag is-light" style="font-family: monospace; min-width: 5.5em; justify-content: center;">{{ item.date }}</span>
+          {% if item.category == "award" %}
+          <span class="tag is-warning is-light">🏆 award</span>
+          {% elif item.category == "paper" %}
+          <span class="tag is-info is-light">📄 paper</span>
+          {% elif item.category == "workshop" %}
+          <span class="tag is-light">📝 workshop</span>
+          {% elif item.category == "talk" %}
+          <span class="tag is-success is-light">🎤 talk</span>
+          {% elif item.category == "grant" %}
+          <span class="tag is-danger is-light">💰 grant</span>
+          {% elif item.category == "service" %}
+          <span class="tag is-primary is-light">🛠 service</span>
+          {% endif %}
+          {{ item.text }}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endif %}
 {% endblock %}
