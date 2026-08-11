@@ -4,6 +4,7 @@ description = "Jack of all trades, ~~master of none~~ Ph.D of Multimedia Analyti
 
 [extra]
 news = [
+  { date = "Aug 2026", category = "news",    text = "Appointed at a Committee Member of the Royal Irish Academy Multidisciplinary Committee for Engineering and Computer Sciences (2026–2030)" },
   { date = "Jun 2026", category = "award",   text = "Won the Lifelog Search Challenge 2026 @ ICMR 2026, Amsterdam" },
   { date = "May 2026", category = "grant",   text = "Secured €7,400 for WhoDunnit — Adapt ACORN Funding Call" },
   { date = "Dec 2025", category = "award",   text = "Adapt Early Stage Researcher of the Year 2025" },
@@ -12,7 +13,7 @@ news = [
 ]
 +++
 
-I am a Postdoctoral Researcher at the ADAPT Centre, Dublin City University, where I explore how humans and AI can work together to interpret and make sense of multimodal activity data. My research sits at the intersection of multimodal retrieval, interaction design, and data visualisation, with growing interest in reflective and socially-aware systems that help people and groups understand their experiences through data. At the moment, I am working on SelfHealth, a commercialisation project that aims to develop a tool for analysing daily life activities using multimodal data from wearable devices, such as smart glasses and smartwatches. This tool will benefit people with chronic conditions, such as diabetes and cardiovascular diseases, by providing insights into their daily habits and suggesting improvements for better health outcomes.
+I am a Assistant Professor at the School of Computing, Dublin City University, where I explore how humans and AI can work together to interpret and make sense of multimodal activity data. My research sits at the intersection of multimodal retrieval, interaction design, and data visualisation, with growing interest in reflective and socially-aware systems that help people and groups understand their experiences through data. At the moment, I am working on SelfHealth, a commercialisation project that aims to develop a tool for analysing daily life activities using multimodal data from wearable devices, such as smart glasses and smartwatches. This tool will benefit people with chronic conditions, such as diabetes and cardiovascular diseases, by providing insights into their daily habits and suggesting improvements for better health outcomes.
 
 Outside research, I enjoy exploring creativity through music, art, and languages. I've built small projects in music generation and VR lifelog visualisation, reflecting my curiosity about how technology can support expression and understanding. I'm also deeply interested in linguistics and psychology, especially how language and perception shape the way people think and interact.
 

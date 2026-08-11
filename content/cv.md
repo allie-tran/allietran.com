@@ -12,7 +12,8 @@ template="plain.html"
 
 | | |
 |----|----|
-| 10.2024 – present | Postdoctoral Researcher, ADAPT Centre, School of Computing, Dublin City University, Ireland |
+| 08.2026 – present | Assistant Professor, School of Computing, Dublin City University, Ireland |
+| 10.2024 – 07.2026 | Postdoctoral Researcher, ADAPT Centre, School of Computing, Dublin City University, Ireland |
 | 01.2024 – present | Part-time Lecturer, School of Computing, Dublin City University, Ireland |
 | 10.2023 – 03.2024 | Research Assistant, ADAPT Centre, Dublin City University, Ireland |
 | 2021 | Data Analyst (Intern), Health Service Executive (HSE), Ireland |
@@ -94,6 +95,8 @@ template="plain.html"
 
 | Year | Role |
 |----|----|
+Committee Member, Royal Irish
+Academy (Engineering and Computer Sciences Committee, 2026–2030),
 | 2028 | TPC co-Chair, MMM 2028 – 34th International Conference on Multimedia Modeling, Davos, Switzerland |
 | 2027 | Workshops co-Chair, ACM Web Conference 2027, Dublin, Ireland |
 | 2027 | Demo co-Chair, [MMM 2027](https://www.mmm2027.net/), Siem Reap, Cambodia |

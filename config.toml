@@ -13,10 +13,10 @@ build_search_index = false
 title = "Allie Tran"
 
 
-[markdown]
+[markdown.highlighting]
 # Whether to do syntax highlighting
 # Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
+theme = "catppuccin-mocha"
 external_links_target_blank = true
 
 [extra]
