@@ -78,6 +78,12 @@
 		{% endif %}
 		</td>
 
+		<td>
+		{% if bib.tags.pdf %}
+		<a href="{{ bib.tags.pdf }}" target="_blank"><i class="fas fa-file-pdf fa-2x"></i></a>
+		{% endif %}
+		</td>
+
 		</tr>
 		{% endfor %}
 		</table>
